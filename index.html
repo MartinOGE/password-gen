@@ -9,31 +9,40 @@
         <h2>Never use an insecure password again.</h2>
     </div>
     <div id="options-div">
-        <div id="generate-div">
-            <button>Generate passwords</button>
-        </div>
         <div id="password-length-div">
-            <button id="decrease-btn">-</button>
-            <p id="password-length-el">12</p>
-            <button id="increase-btn">+</button>
+            <div id="password-length-display-div">
+                <p class="p-info">Password length:</p>
+                <p id="password-length-el" class="p-output">12</p>
+            </div>
+            <button id="decrease-btn">-1</button>
+            <button id="increase-btn">+1</button>
+            <button id="increase-btn">8</button>
+            <button id="increase-btn">16</button>
+            <button id="increase-btn">24</button>
+            <button id="increase-btn">32</button>
+            <button id="increase-btn">64</button>
         </div>
         <div id="password-characters-div">
+            <p class="p-info">Password characters</p>
             <button id="uppercase-btn">Uppercase</button>
             <button id="lowercase-btn">Lowercase</button>
             <button id="numbers-btn">Numbers</button>
             <button id="symbols-btn">Symbols</button>
         </div>
+        <div id="generate-div">
+            <button>Generate passwords</button>
+        </div>
     </div>
-    <hr>
     <div id="output-div">
         <div id="passwords-div">
-            <p id="password1-el">Password1</p>
-            <p id="password2-el">Password2</p>
+            <p id="password1-el" class="p-output">Password1</p>
+            <p id="password2-el" class="p-output">Password2</p>
         </div>
-        <div id="copy-passwords-div">
+        <p class="p-info">Click on a password to copy it to your clipboard.</p>
+        <!-- <div id="copy-passwords-div">
             <button id="copy-password1-btn">Copy to clipboard</button>
             <button id="copy-password2-btn">Copy to clipboard</button>
-        </div>
+        </div> -->
     </div>
     <script src="index.js"></script>
 </body>

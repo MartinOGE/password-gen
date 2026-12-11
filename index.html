@@ -14,29 +14,30 @@
                 <p class="p-info">Password length:</p>
                 <p id="password-length-el" class="p-output">12</p>
             </div>
-            <button id="decrease-btn">-1</button>
-            <button id="increase-btn">+1</button>
-            <button id="increase-btn">8</button>
-            <button id="increase-btn">16</button>
-            <button id="increase-btn">24</button>
-            <button id="increase-btn">32</button>
-            <button id="increase-btn">64</button>
+            <button class="password-length-btn" onclick="decreasePasswordLength()">-1</button>
+            <button class="password-length-btn" onclick="increasePasswordLength()">+1</button>
+            <button class="password-length-btn" onclick="setPasswordLength(8)">8</button>
+            <button class="password-length-btn" onclick="setPasswordLength(12)">12</button>
+            <button class="password-length-btn" onclick="setPasswordLength(16)">16</button>
+            <button class="password-length-btn" onclick="setPasswordLength(24)">24</button>
+            <button class="password-length-btn" onclick="setPasswordLength(32)">32</button>
+            <button class="password-length-btn" onclick="setPasswordLength(64)">64</button>
         </div>
         <div id="password-characters-div">
             <p class="p-info">Password characters</p>
-            <button id="uppercase-btn">Uppercase</button>
-            <button id="lowercase-btn">Lowercase</button>
-            <button id="numbers-btn">Numbers</button>
-            <button id="symbols-btn">Symbols</button>
+            <button onclick="toggleUppercase()" id="uppercase-btn">Uppercase</button>
+            <button onclick="toggleLowercase()" id="lowercase-btn">Lowercase</button>
+            <button onclick="toggleNumbers()" id="numbers-btn">Numbers</button>
+            <button onclick="toggleSymbols()" id="symbols-btn">Symbols</button>
         </div>
         <div id="generate-div">
-            <button>Generate passwords</button>
+            <button id="generate-btn" onclick="generatePasswords()">Generate passwords</button>
         </div>
     </div>
     <div id="output-div">
         <div id="passwords-div">
-            <p id="password1-el" class="p-output">Password1</p>
-            <p id="password2-el" class="p-output">Password2</p>
+            <p id="password1-el" class="p-output" onclick="copyPassword1()">Password1</p>
+            <p id="password2-el" class="p-output" onclick="copyPassword2()">Password2</p>
         </div>
         <p class="p-info">Click on a password to copy it to your clipboard.</p>
         <!-- <div id="copy-passwords-div">

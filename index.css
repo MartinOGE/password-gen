@@ -1,5 +1,5 @@
 body {
-    margin-top: 115px;
+    margin-top: 70px;
     margin-left: 52px;
     background-color: #1F2937;
     font-family: 'Karla', sans-serif;
@@ -100,4 +100,19 @@ button:active {
 
 #passwords-div .p-output {
     margin: 0;
+}
+
+.btn-active {
+    background-color: #047857;
+    text-decoration: line-through;
+}
+
+#generate-btn {
+    /* background-color: #4ADF86; */
+    /* font-size: 20px; */
+    font-weight: bold;
+    /* padding: 10px 18px;
+    margin-right: 10px;
+    margin-bottom: 16px; */
+    /* cursor: pointer; */
 }
